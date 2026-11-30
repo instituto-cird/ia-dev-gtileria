@@ -41,7 +41,7 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué hubo que corregir o rehacer | Nada |
 | Cómo se verificó | CI |
 | Qué decisión fue propia | Todo el trabajo fue propio |
-| Commit o PR | |
+| Commit o PR |PR #1 - [https://github.com/instituto-cird/ia-dev-gtileria/pull/1]|
 
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
