@@ -45,6 +45,21 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
+### Entrada 001 · Lab 1 · 
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-03 |
+| Herramienta | Gemini |
+| Nivel de autonomía / 3 consultor / 
+| Para qué se usó | Resolver un error de ejecución de OpenRouter |
+| Qué hizo la IA | Explico los comandos paso a paso luego de dianosticar el error 
+'ReadTimeout' en 'nube-grande' y sugirió cambiar el modelo |
+| Qué hubo que corregir o rehacer | Solo reemplazar al modelo nvidia/nemotron-3.5-super-vl:free |
+| Cómo se verificó | Corriendo devuelta la prueba ya con el nuevo modelo de nube-grande |
+| Qué decisión fue propia | Todo menos el arreglo del error del 'ReadTimeout' |
+| Commit o PR | |
+
 ---
 
 ## Resumen por laboratorio
